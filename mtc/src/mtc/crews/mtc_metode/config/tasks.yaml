@@ -1,0 +1,13 @@
+mtc_metode_recommendation_task:
+  description: >
+    Analisis metode maintenance sistem kelistrikan berdasarkan topik berikut: {topic}.
+    Jelaskan fungsi peralatan listrik, potensi gangguan, cara maintenance yang tepat.
+    Sertakan analisis rekomendasi tindakan maintenance (preventive, corrective, atau predictive maintenance).
+
+  expected_output: >
+    Laporan analisis metodemaintenance listrik dalam bahasa Indonesia yang berisi:
+    ringkasan fungsi equipment listrik, 
+    alur maintenance yang tepat,
+    lama waktu yang dibutuhkan untuk maintenance,
+    lama periode maintenance,
+    serta rekomendasi tindakan maintenance yang jelas dan teknis.

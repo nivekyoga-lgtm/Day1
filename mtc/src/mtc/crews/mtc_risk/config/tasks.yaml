@@ -1,0 +1,22 @@
+mtc_risk_task:
+  description: >
+    Analisis risiko pada sistem kelistrikan berdasarkan topik berikut: {topic}.
+    Identifikasi fungsi setiap peralatan listrik seperti panel distribusi, motor listrik,
+    sensor, PLC, inverter (VFD), dan sistem kontrol.
+
+    Jelaskan potensi risiko K3 listrik seperti sengatan listrik, arc flash, short circuit,
+    overload, grounding failure, serta potensi kebakaran akibat gangguan kelistrikan.
+
+    Sertakan juga analisis risiko kerusakan peralatan yang dapat menyebabkan downtime,
+    penurunan performa, atau kegagalan sistem produksi.
+
+    Berikan evaluasi tingkat risiko serta rekomendasi tindakan mitigasi berbasis metode
+    maintenance (preventive, corrective, predictive, atau condition-based maintenance).
+
+  expected_output: >
+    Laporan analisis risiko maintenance listrik dalam bahasa Indonesia yang berisi:
+    - Identifikasi risiko K3 listrik (sengatan listrik, arc flash, short circuit, dll)
+    - Identifikasi risiko kerusakan equipment dan dampaknya ke sistem
+    - Analisis tingkat risiko (rendah, sedang, tinggi, kritis)
+    - Alur atau pendekatan maintenance yang tepat untuk mitigasi risiko
+    - Estimasi waktu maintenance (downtime)
